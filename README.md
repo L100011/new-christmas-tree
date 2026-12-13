@@ -2,6 +2,12 @@
 
 两个完全不同技术路线的圣诞树页面，纯前端、零依赖、下载即用。
 
+**在线预览**
+
+- 合集首页：https://l100011.github.io/christmas-tree-web/
+- 01 星空圣诞树贺卡：https://l100011.github.io/christmas-tree-web/01-video-card/
+- 02 鎏金星河：https://l100011.github.io/christmas-tree-web/02-webgl-gold/
+
 **01 星空圣诞树贺卡**（视频 + 滤镜 + 祝福语 + 导出自包含 HTML）
 
 ![星空圣诞树贺卡](docs/preview-card.png)
@@ -55,6 +61,7 @@
 
 ```
 .
+├─ index.html            合集首页（在线预览入口）
 ├─ 01-video-card/
 │  ├─ index.html
 │  ├─ style.css

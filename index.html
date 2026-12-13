@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>圣诞树网页合集 · Christmas Tree Web</title>
+<style>
+  :root{
+    --gold:#e8c87a; --gold-2:#b8894a; --ink:#050505; --line:rgba(232,200,122,.28);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:44px;padding:56px 20px;
+    background:radial-gradient(circle at 50% 0%,#191307 0%,#0a0906 42%,var(--ink) 100%);
+    color:#efe6d2;font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{text-align:center}
+  h1{
+    font-size:clamp(26px,5vw,44px);font-weight:600;letter-spacing:.22em;text-indent:.22em;
+    background:linear-gradient(180deg,#fff6dc 0%,var(--gold) 48%,var(--gold-2) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{margin-top:14px;font-size:13px;letter-spacing:.3em;text-indent:.3em;color:rgba(239,230,210,.5)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;width:100%;max-width:920px}
+  a.card{
+    display:block;text-decoration:none;color:inherit;position:relative;overflow:hidden;
+    border:1px solid var(--line);border-radius:16px;padding:26px 24px;
+    background:linear-gradient(160deg,rgba(232,200,122,.07),rgba(255,255,255,.015));
+    transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
+  }
+  a.card:hover{transform:translateY(-5px);border-color:rgba(232,200,122,.62);box-shadow:0 18px 44px -18px rgba(232,200,122,.35)}
+  .tag{font-size:11px;letter-spacing:.2em;color:var(--gold);opacity:.85}
+  h2{margin:12px 0 10px;font-size:20px;font-weight:600;letter-spacing:.04em}
+  p{font-size:13.5px;line-height:1.85;color:rgba(239,230,210,.62)}
+  .meta{margin-top:18px;font-size:11.5px;letter-spacing:.12em;color:rgba(232,200,122,.7)}
+  footer{font-size:11.5px;letter-spacing:.14em;color:rgba(239,230,210,.32);text-align:center;line-height:2}
+  footer a{color:rgba(232,200,122,.72);text-decoration:none}
+  @media (max-width:520px){ body{gap:34px;padding:40px 16px} }
+</style>
+</head>
+<body>
+  <header>
+    <h1>圣诞树网页合集</h1>
+    <div class="sub">CHRISTMAS TREE WEB</div>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="./01-video-card/">
+      <div class="tag">01 / VIDEO</div>
+      <h2>星空圣诞树贺卡</h2>
+      <p>18 秒实拍星空树视频，5 套滤镜主题一键切换，祝福语与落款可自定义，支持导出为单文件 HTML 分享。</p>
+      <div class="meta">移动端优先 · 可导出 · 带配乐</div>
+    </a>
+    <a class="card" href="./02-webgl-gold/">
+      <div class="tag">02 / WEBGL</div>
+      <h2>鎏金星河 · 粒子圣诞树</h2>
+      <p>WebGL2 + GLSL 实时渲染的 1920×1080 黑金粒子树，18 秒时间轴与音乐节拍同步，非视频、纯着色器绘制。</p>
+      <div class="meta">实时渲染 · 音画同步 · 全屏适配</div>
+    </a>
+  </div>
+
+  <footer>
+    纯静态页面，无需构建 &nbsp;·&nbsp; MIT License<br>
+    <a href="https://github.com/L100011/christmas-tree-web">GitHub 源码</a>
+  </footer>
+</body>
+</html>
