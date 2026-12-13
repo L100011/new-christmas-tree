@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Merry Christmas · 星空圣诞树</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input class="th-radio" type="radio" name="theme" id="th-orig" value="orig" checked>
+<input class="th-radio" type="radio" name="theme" id="th-pink" value="pink">
+<input class="th-radio" type="radio" name="theme" id="th-blue" value="blue">
+<input class="th-radio" type="radio" name="theme" id="th-purple" value="purple">
+<input class="th-radio" type="radio" name="theme" id="th-gold" value="gold">
+<div class="bg-fx"></div>
+<div class="wrap">
+  <div class="header">
+    <h1>Merry Christmas</h1>
+    <p>专属星空圣诞树 · 可自由定制主题与祝福</p>
+  </div>
+  <div class="stage">
+    <video id="v" controls playsinline webkit-playsinline x5-playsinline preload="metadata" loop poster="assets/poster.jpg" src="assets/tree.mp4"></video>
+    <div class="greeting-layer" id="gl">
+      <div class="g-line1" id="g1">Merry Christmas</div>
+      <div class="g-line2" id="g2">愿你圣诞快乐 · 星河长明</div>
+    </div>
+  </div>
+  <div class="panel">
+    <noscript><div class="js-warn">当前应用预览器禁用了脚本：上方 5 种配色可直接点击切换，如需修改祝福语或导出定制文件，请点击右上角「用浏览器打开」（如 Chrome / Edge / Safari）。</div></noscript>
+    <div class="sec-head">
+      <span class="sec-title">圣诞树与星空主题配色</span>
+      <span class="sec-sub" id="curTheme">当前：星河原色</span>
+    </div>
+    <div class="themes" id="themeBox">
+      <label class="t-btn" for="th-orig" data-id="orig"><span class="dot" style="background:#56d6ff"></span>星河原色</label>
+      <label class="t-btn" for="th-pink" data-id="pink"><span class="dot" style="background:#ff72b6"></span>樱花粉</label>
+      <label class="t-btn" for="th-blue" data-id="blue"><span class="dot" style="background:#3898ff"></span>极光蓝</label>
+      <label class="t-btn wide" for="th-purple" data-id="purple"><span class="dot" style="background:#a56eff"></span>紫晶夜</label>
+      <label class="t-btn wide" for="th-gold" data-id="gold"><span class="dot" style="background:#f5c556"></span>香槟金</label>
+    </div>
+    <div class="sec-head">
+      <span class="sec-title">视频结尾祝福语修改</span>
+      <span class="sec-sub">尾声显示于画面底部</span>
+    </div>
+    <div class="inputs">
+      <input class="inp" id="in1" type="text" maxlength="40" value="Merry Christmas" placeholder="主祝福语（例如 Merry Christmas）">
+      <input class="inp" id="in2" type="text" maxlength="40" value="愿你圣诞快乐 · 星河长明" placeholder="副祝福语（例如 愿你圣诞快乐 · 星河长明）">
+    </div>
+    <div class="btn-row">
+      <button class="cta" id="applyBtn" type="button">保存并按新设定播放</button>
+      <button class="cta-exp" id="exportBtn" type="button">导出定制 HTML</button>
+    </div>
+    <div class="exp-tip" id="expTip"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
